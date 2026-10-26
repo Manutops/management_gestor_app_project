@@ -1,0 +1,11 @@
+- 1. Horas: ¿cuántas hice de 4? Suma al contador total (meta: 100): hice un aproximado de 3 horas con 15 min en total, pero no medí el tiempo con rigurosidad. Lo tomo porque en realidad trabaje 4 días pero hubo días que no trabaje 1 hora seguido. 
+
+- 2. Entregable: ¿qué commit demuestra lo que hice esta semana?: 
++ el commit que hice el día uno en git sobre los requisitos .
++ el commit que hice el día dos respecto a los ejercicios de python.
++ el tercer día no hice commit pero si guardé el resultado de la función comentada, trataba sobre una función que auditoraba el estado de una idea si había sido completada o no.
+
+- 3. Bloqueo: ¿dónde me atasqué o dudé de mí? ¿Qué paso más pequeño habría evitado el
+atasco?: Dudé más de mi cuando me toco afrontar sintaxis y semantica que no conocía de TSx y de python, maneras que no sabía que había de escribir una función. Un paso más pequeño que me habría evitado el atasco es preguntar directamente en el editor, generalmente el editor de VS autocompleta el comentario o explica la duda. 
+
+- 4. Ajuste: ¿qué dos acciones de la cuadrícula toco la próxima semana?: 
