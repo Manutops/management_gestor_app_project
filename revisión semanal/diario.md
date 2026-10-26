@@ -8,4 +8,6 @@
 - 3. Bloqueo: ¿dónde me atasqué o dudé de mí? ¿Qué paso más pequeño habría evitado el
 atasco?: Dudé más de mi cuando me toco afrontar sintaxis y semantica que no conocía de TSx y de python, maneras que no sabía que había de escribir una función. Un paso más pequeño que me habría evitado el atasco es preguntar directamente en el editor, generalmente el editor de VS autocompleta el comentario o explica la duda. 
 
-- 4. Ajuste: ¿qué dos acciones de la cuadrícula toco la próxima semana?: 
+- 4. Ajuste: ¿qué dos acciones de la cuadrícula toco la próxima semana?: - 4. Ajuste: Próxima semana toco (1) "Escribir 15 funciones": 5 funciones del gestor de gastos
+  y (2) "Commits pequeños cada sesión". Añado un glosario de sintaxis nueva en el diario
+  y registro hora de inicio y fin de cada sesión.

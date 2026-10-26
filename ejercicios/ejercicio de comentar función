@@ -1,0 +1,34 @@
+ // Toggle completion with Motivational Toast (RF06, RNF5)
+  const handleToggleComplete = async (idea: Idea) => {
+    const isNowCompleted = !idea.completed; //Cambia el estado de completado y vicersa
+    const now = new Date(); // Fecha y hora actual para el registro de auditoría
+    const dateStr = now.toISOString().split('T')[0]; //cambia la fecha a formato ISO para el registro de auditoría
+    const entry: AuditEntry = {//crea un registro de auditoría para el cambio de estado
+      id: 'aud-' + Date.now(),
+      timestamp: 'Hoy, ' + now.toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' }),//cambia la hora a formato de 2 dígitos para el registro de auditoría
+      title: isNowCompleted ? 'Idea Culminada' : 'Idea Reabierta',// cambia el título del registro de auditoría según el estado de completado
+      note: isNowCompleted// cambia la nota del registro de auditoría según el estado de completado
+        ? 'La idea fue marcada como ejecutada y materializada en el Lienzo.'
+        : 'La idea fue devuelta a la lista activa para iteración continua.',
+      eventType: 'status',// cambia el tipo de evento del registro de auditoría según el estado de completado
+      previousValue: idea.completed ? 'Completada' : 'Pendiente',// cambia el valor anterior del registro de auditoría según el estado de completado
+      newValue: isNowCompleted ? 'Completada' : 'Pendiente',// cambia el nuevo valor del registro de auditoría según el estado de completado
+    };
+    const updatedIdea: Idea = {//actualiza la idea con el nuevo estado de completado, la fecha de completado y el porcentaje de progreso
+      ...idea,
+      completed: isNowCompleted,
+      completedAt: isNowCompleted ? dateStr : undefined,
+      progressPercent: isNowCompleted ? 100 : idea.progressPercent || 50,
+      auditTrail: [entry, ...idea.auditTrail],// agrega el nuevo registro de auditoría al inicio del historial de auditoría
+    };
+
+    if (await persistIdea(updatedIdea) && isNowCompleted) {// si la idea se marcó como completada, muestra un mensaje motivacional llamando a la función getRandomMotivationalQuote() y establece el estado de visibilidad del toast en verdadero
+      setCurrentQuote(getRandomMotivationalQuote());
+      setToastVisible(true);
+    }
+  };
+
+//dudas respecto a handleSaveNewIdea: que sifnifica async:  La palabra clave `async` en JavaScript y TypeScript se utiliza para declarar una función asíncrona. Esto significa que la función puede contener operaciones que no se completan de inmediato, como llamadas a APIs, operaciones de lectura/escritura de archivos, o cualquier otra tarea que pueda tardar un tiempo en completarse.
+// porque delclaramos todas las variables con 'const': En JavaScript y TypeScript, `const` se utiliza para declarar variables cuyo valor no debe cambiar después de su inicialización. Esto ayuda a prevenir errores accidentales donde una variable podría ser reasignada, lo que es especialmente útil en funciones asíncronas donde el estado puede ser crítico. Además, `const` proporciona claridad al indicar que la variable es inmutable dentro del alcance de la función.
+// que tipo registro es el que se usa en AuditEntry: El tipo `AuditEntry` es un objeto que representa un registro de auditoría para una idea. Contiene información sobre eventos importantes relacionados con la idea, como cambios de estado, notas añadidas, reprogramaciones, etc. Cada `AuditEntry` incluye propiedades como `id`, `timestamp`, `title`, `note`, `eventType`, y opcionalmente `previousValue` y `newValue` para registrar los cambios realizados.
+// es AuditEntry un tipo de dato o una clase: `AuditEntry` es un tipo de dato definido en TypeScript, generalmente como una interfaz o un tipo que describe la forma de un objeto. No es una clase, sino una estructura que define qué propiedades debe tener un registro de auditoría y sus tipos de datos asociados. Esto permite a TypeScript realizar comprobaciones de tipo y garantizar que los objetos que se crean como `AuditEntry` cumplan con la estructura esperada.
