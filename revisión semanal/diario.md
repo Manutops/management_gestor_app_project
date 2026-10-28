@@ -11,3 +11,7 @@ atasco?: Dudé más de mi cuando me toco afrontar sintaxis y semantica que no co
 - 4. Ajuste: ¿qué dos acciones de la cuadrícula toco la próxima semana?: - 4. Ajuste: Próxima semana toco (1) "Escribir 15 funciones": 5 funciones del gestor de gastos
   y (2) "Commits pequeños cada sesión". Añado un glosario de sintaxis nueva en el diario
   y registro hora de inicio y fin de cada sesión.
+
+
+  Glosario:
+  - .1f es un parametro en el que le indicas a un float cuandos decimales mostrar y los redondea, por ejemplo: si ponemos " .1f " vamos a permitir que solo muestre 1 decimal. Si ponemos " .3f " vamos a permitir solo 3 decimales.
