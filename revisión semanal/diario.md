@@ -1,3 +1,6 @@
+
+Semana 1
+
 - 1. Horas: ¿cuántas hice de 4? Suma al contador total (meta: 100): hice un aproximado de 3 horas con 15 min en total, pero no medí el tiempo con rigurosidad. Lo tomo porque en realidad trabaje 4 días pero hubo días que no trabaje 1 hora seguido. 
 
 - 2. Entregable: ¿qué commit demuestra lo que hice esta semana?: 
@@ -13,5 +16,12 @@ atasco?: Dudé más de mi cuando me toco afrontar sintaxis y semantica que no co
   y registro hora de inicio y fin de cada sesión.
 
 
+Semana 2
+
+Miercoles 45 min
+
+Jueves incio 8:51 AM
+
   Glosario:
   - .1f es un parametro en el que le indicas a un float cuandos decimales mostrar y los redondea, por ejemplo: si ponemos " .1f " vamos a permitir que solo muestre 1 decimal. Si ponemos " .3f " vamos a permitir solo 3 decimales.
+  - {a [clave']} donde "a" es un iterador de una lista y "clave" es la clave de un item en un diccionario. Es la manera mas noble de iterar una lista donde hay diccionarios dentro.El iterador va a iterar el valor de las claves que le dimos.
