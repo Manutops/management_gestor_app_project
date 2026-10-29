@@ -65,3 +65,17 @@ def listar_gastos():
 
 
 listar_gastos()  # Llama a la función para listar los gastos registrados
+
+
+
+def calcular_total_gastos():
+    """
+    Calcula el total de los gastos registrados.
+
+    Returns:
+        float: Total de los gastos.
+    """
+    total = sum(gasto['monto'] for gasto in gastos)
+    return total
+
+print(f"Total de gastos: ${calcular_total_gastos(): .2f}")  # Muestra el total de los gastos registrados
