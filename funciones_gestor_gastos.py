@@ -67,7 +67,7 @@ def listar_gastos():
 listar_gastos()  # Llama a la función para listar los gastos registrados
 
 
-
+#funcion para calcular el total de los gastos registrados
 def calcular_total_gastos():
     """
     Calcula el total de los gastos registrados.
@@ -79,3 +79,57 @@ def calcular_total_gastos():
     return total
 
 print(f"Total de gastos: ${calcular_total_gastos(): .2f}")  # Muestra el total de los gastos registrados
+
+
+def eliminar_gasto(categoria):
+    """
+    Elimina un gasto de la lista de gastos según la categoría.
+
+    Args:
+        categoria (str): Categoría del gasto a eliminar.
+
+    Returns:
+        None
+    """
+    for gasto in gastos:
+        if gasto['categoria'] == categoria:
+            gastos.remove(gasto)
+            print(f"Gasto eliminado: {categoria}")
+            return
+
+    print(f"No se encontró ningún gasto con la categoría: {categoria}")
+    #dudas: ¿porque no se coloca el else? 
+    '''el else no es necesario en este caso porque si se 
+    encuentra un gasto con la categoría especificada, la función
+     termina con un return después de eliminar el gasto y mostrar el
+       mensaje de confirmación. Si no se encuentra ningún gasto con
+         esa categoría, el bucle for termina y se ejecuta el print que indica
+          que no se encontró ningún gasto. Por lo tanto, no es necesario
+            un else explícito.  '''
+
+#eliminar_gasto("Transporte")  # Llama a la función para eliminar un gasto por categoría
+
+listar_gastos()  # Llama a la función para listar los gastos registrados después de eliminar uno
+
+
+def eliminar_gasto_por_monto_y_categoria(monto, categoria):
+    """
+    Elimina un gasto de la lista de gastos según el monto y la categoría.
+
+    Args:
+        monto (float): Monto del gasto a eliminar.
+        categoria (str): Categoría del gasto a eliminar.
+
+    Returns:
+        None
+    """
+    for gasto in gastos:
+        if gasto['monto'] == monto and gasto['categoria'] == categoria:
+            gastos.remove(gasto)
+            print(f"Gasto eliminado: {categoria} - ${monto: .2f}")
+            return
+
+    print(f"No se encontró ningún gasto con la categoría: {categoria} y el monto: ${monto: .2f}")
+
+eliminar_gasto_por_monto_y_categoria(15.50, "Entretenimiento")  # Llama a la función para eliminar un gasto por monto y categoría
+listar_gastos()  # Llama a la función para listar los gastos registrados después de eliminar uno

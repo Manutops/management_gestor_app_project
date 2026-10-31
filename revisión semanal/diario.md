@@ -20,7 +20,9 @@ Semana 2
 
 Miercoles 45 min
 
-Jueves incio 8:51 AM
+Jueves incio 8:51 AM - 9:39 AM
+
+sabado inicio 4:12 PM -
 
   Glosario:
   - .1f es un parametro en el que le indicas a un float cuandos decimales mostrar y los redondea, por ejemplo: si ponemos " .1f " vamos a permitir que solo muestre 1 decimal. Si ponemos " .3f " vamos a permitir solo 3 decimales.
