@@ -27,3 +27,5 @@ sabado inicio 4:12 PM -
   Glosario:
   - .1f es un parametro en el que le indicas a un float cuandos decimales mostrar y los redondea, por ejemplo: si ponemos " .1f " vamos a permitir que solo muestre 1 decimal. Si ponemos " .3f " vamos a permitir solo 3 decimales.
   - {a [clave']} donde "a" es un iterador de una lista y "clave" es la clave de un item en un diccionario. Es la manera mas noble de iterar una lista donde hay diccionarios dentro.El iterador va a iterar el valor de las claves que le dimos.
+
+- compresión de listas: es una manera en la cual podemos crear una lista nueva a partir de una lista ya existente,para iterar y poner condicionales si lo requerimos. La sintaxis es: [expresión for elemento in iterable if condición]

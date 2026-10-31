@@ -35,6 +35,8 @@ def registrar_gasto(gastos, categoria, monto):
 (registrar_gasto(gastos, "Transporte", 20.00))
 (registrar_gasto(gastos, "Entretenimiento", 15.50))
 (registrar_gasto(gastos, "Salud", 30.25))
+registrar_gasto(gastos, "Servicios", 45.00)
+registrar_gasto(gastos, "Hogar", 150.00)
 (registrar_gasto(gastos, "Educación", 100.00))
 (registrar_gasto(gastos, "Ropa", 75.00))
 (registrar_gasto(gastos, "Viajes", 200.00))
@@ -109,7 +111,7 @@ def eliminar_gasto(categoria):
 
 #eliminar_gasto("Transporte")  # Llama a la función para eliminar un gasto por categoría
 
-listar_gastos()  # Llama a la función para listar los gastos registrados después de eliminar uno
+#listar_gastos()  # Llama a la función para listar los gastos registrados después de eliminar uno
 
 
 def eliminar_gasto_por_monto_y_categoria(monto, categoria):
@@ -131,5 +133,34 @@ def eliminar_gasto_por_monto_y_categoria(monto, categoria):
 
     print(f"No se encontró ningún gasto con la categoría: {categoria} y el monto: ${monto: .2f}")
 
-eliminar_gasto_por_monto_y_categoria(15.50, "Entretenimiento")  # Llama a la función para eliminar un gasto por monto y categoría
-listar_gastos()  # Llama a la función para listar los gastos registrados después de eliminar uno
+#eliminar_gasto_por_monto_y_categoria(15.50, "Entretenimiento")  # Llama a la función para eliminar un gasto por monto y categoría
+#listar_gastos()  # Llama a la función para listar los gastos registrados después de eliminar uno
+
+def filtrar_gastos_por_categoria(categoria):
+    """
+    Filtra los gastos registrados por categoría.
+
+    Args:
+        categoria (str): Categoría por la cual filtrar los gastos.
+
+    Returns:
+        list: Lista de gastos filtrados por categoría.
+    """
+    gastos_filtrados = [gasto for gasto in gastos if gasto['categoria'] == categoria]
+    return gastos_filtrados
+    #dudas: 1) ¿porque la variable gasto se repite antes y despues del for ?
+    '''La variable gasto se repite antes y después del for porque se está
+      utilizando una comprensión de listas y la sintaxis de la comprensión
+        de listas requiere que se defina una variable para
+          representar cada elemento de la lista.  '''
+    #2) que es comprension de listas: 
+    ''' La comprensión de listas es una forma concisa y legible
+        de crear listas en Python. Permite generar una nueva lista
+       aplicando una expresión a cada elemento de una secuencia o iterable,
+         opcionalmente filtrando elementos según una condición. La sintaxis
+           básica es: [expresión for elemento in iterable if condición].'''
+
+
+
+print(filtrar_gastos_por_categoria("Hogar"))  # Llama a la función para filtrar los gastos por categoría
+    
