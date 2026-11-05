@@ -33,7 +33,7 @@ def registrar_gasto(gastos, categoria, monto):
     
     
 
-(registrar_gasto(gastos, "Alimentos", 50.75))
+'''(registrar_gasto(gastos, "Alimentos", 50.75))
 (registrar_gasto(gastos, "Transporte", 20.00))
 (registrar_gasto(gastos, "Entretenimiento", 15.50))
 (registrar_gasto(gastos, "Salud", 30.25))
@@ -42,7 +42,7 @@ registrar_gasto(gastos, "Hogar", 150.00)
 (registrar_gasto(gastos, "Educación", 100.00))
 (registrar_gasto(gastos, "Ropa", 75.00))
 (registrar_gasto(gastos, "Viajes", 200.00))
-(registrar_gasto(gastos, "Hogar", 60.00))
+(registrar_gasto(gastos, "Hogar", 60.00))'''
 
 
 #print(gastos)  # Muestra la lista completa de gastos registrados
@@ -168,6 +168,39 @@ print(filtrar_gastos_por_categoria("Hogar"))  # Llama a la función para filtrar
 
 
 
+
+
+registro_gasto_input=input("¿Deseas registrar un nuevo gasto? (s/n): ").lower()
+
+registro_gasto_input = registro_gasto_input.strip()  # Elimina espacios en blanco al inicio y al final
+
+if registro_gasto_input == 's':
+    categoria = input("Ingrese la categoría del gasto: ")
+    monto = float(input("Ingrese el monto del gasto: "))
+    registrar_gasto(gastos, categoria, monto)
+    print(f"Gasto registrado: {categoria} - ${monto: .2f}")
+
+else:
+    print("No se registró ningún gasto.")
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 #duda
 
 ''''como se puede guardar la lista de gastos en un archivo JSON 
@@ -248,3 +281,7 @@ def leer_gastos_desde_json(nombre_archivo):
         return []
 
 print (leer_gastos_desde_json('gastos.json'))  # Llama a la función para leer los gastos desde un archivo JSON
+
+
+
+

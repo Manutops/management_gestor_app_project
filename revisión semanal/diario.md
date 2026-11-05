@@ -38,7 +38,7 @@ Ajuste: Próxima semana toco (1) "Leer y guardar JSON": guardar y cargar los gas
 Semana 3
 
 miercoles 10:19 pm- 11:00 pm
-jueves 5:13 pm - 
+jueves 5:13 pm - 5:50 pm
 
 
   Glosario:
