@@ -1,4 +1,6 @@
 
+import json
+
 gastos = []
 
 #funcion para registrar un gasto
@@ -163,4 +165,67 @@ def filtrar_gastos_por_categoria(categoria):
 
 
 print(filtrar_gastos_por_categoria("Hogar"))  # Llama a la función para filtrar los gastos por categoría
+
+
+
+#duda
+
+''''como se puede guardar la lista de gastos en un archivo JSON 
+para que los datos persistan entre ejecuciones del programa?
+Para guardar la lista de gastos en un archivo JSON y asegurar que los datos
+ persistan entre ejecuciones del programa, puedes utilizar el módulo `json` de Python.
+   Aquí tienes un ejemplo de cómo hacerlo: 
+   paso 1: Guardar la lista de gastos en un archivo JSON
+   paso 2: Cargar la lista de gastos desde un archivo JSON
+   paso 3: Integrar la funcionalidad de guardar y cargar en tu programa'''
+
+
+def guardar_gastos_en_json(gastos, nombre_archivo):
+    """
+    Guarda la lista de gastos en un archivo JSON.
+
+    Args:
+        gastos (list): Lista de gastos a guardar.
+        nombre_archivo (str): Nombre del archivo JSON donde se guardarán los gastos.
+
+    Returns:
+        None
+    """
+    with open(nombre_archivo, 'w') as archivo:
+        json.dump(gastos, archivo, indent=4)
+
+    '''dudas: 
+    1) que significa indent=4 en json.dump?:
+    El parámetro `indent=4` en `json.dump` se utiliza para formatear el archivo JSON de 
+    salida con una sangría de 4 espacios, lo que hace que el archivo sea más legible 
+    para los humanos. Cada nivel de anidación en la estructura de datos se indenta
+      con 4 espacios, facilitando la visualización de la jerarquía de los datos.
+   
+    
+    2) que significa 'w' en open(nombre_archivo, 'w')?:
+    El modo `'w'` en la función `open` significa "write" (escribir). Cuando abres
+      un archivo en modo `'w'`, si el archivo ya existe, se sobrescribirá y se borrará su 
+      contenido anterior. Si el archivo no existe, se creará uno nuevo. Este modo se utiliza 
+      para escribir datos en un archivo.
+    
+    3) que significa json.dump(gastos, archivo)?:
+    La función `json.dump(gastos, archivo)` se utiliza para serializar (convertir) la lista de gastos en 
+    formato JSON y escribirla directamente en el archivo especificado.
+      - `gastos`: Es la lista de gastos que deseas guardar en el archivo JSON.
+    
+    4) que significa with open(nombre_archivo, 'w') as archivo?:
+    La línea `with open(nombre_archivo, 'w') as archivo:` es una forma de abrir un archivo en Python utilizando
+      un contexto de administrador de recursos.
+      - `with`: Esta palabra clave se utiliza para crear un contexto en el que se abre el archivo. 
+      Esto asegura que el archivo se cierre automáticamente al salir del bloque `with`, incluso
+        si ocurre un error dentro del bloque.
+      - `open(nombre_archivo, 'w')`: Abre el archivo con el nombre especificado en modo escritura (`'w'`).
+        Si el archivo no existe, se creará uno nuevo. Si ya existe, su contenido se sobrescribirá.
+      - `as archivo`: Asigna el objeto de archivo abierto a la variable `archivo`, que se puede 
+      utilizar dentro del bloque `with` para realizar operaciones de lectura o escritura en el archivo.
+    '''
+
+    
+
+guardar_gastos_en_json(gastos, 'gastos.json')  # Llama a la función para guardar los gastos en un archivo JSON
     
