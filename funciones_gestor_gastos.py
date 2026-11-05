@@ -151,16 +151,16 @@ def filtrar_gastos_por_categoria(categoria):
     gastos_filtrados = [gasto for gasto in gastos if gasto['categoria'] == categoria]
     return gastos_filtrados
     #dudas: 1) ¿porque la variable gasto se repite antes y despues del for ?
-    '''La variable gasto se repite antes y después del for porque se está
-      utilizando una comprensión de listas y la sintaxis de la comprensión
-        de listas requiere que se defina una variable para
-          representar cada elemento de la lista.  '''
-    #2) que es comprension de listas: 
-    ''' La comprensión de listas es una forma concisa y legible
-        de crear listas en Python. Permite generar una nueva lista
-       aplicando una expresión a cada elemento de una secuencia o iterable,
-         opcionalmente filtrando elementos según una condición. La sintaxis
-           básica es: [expresión for elemento in iterable if condición].'''
+'''La variable gasto se repite antes y después del for porque se está
+    utilizando una comprensión de listas y la sintaxis de la comprensión
+    de listas requiere que se defina una variable para
+        representar cada elemento de la lista.  '''
+#2) que es comprension de listas: 
+''' La comprensión de listas es una forma concisa y legible
+    de crear listas en Python. Permite generar una nueva lista
+    aplicando una expresión a cada elemento de una secuencia o iterable,
+        opcionalmente filtrando elementos según una condición. La sintaxis
+        básica es: [expresión for elemento in iterable if condición].'''
 
 
 
@@ -228,4 +228,23 @@ def guardar_gastos_en_json(gastos, nombre_archivo):
     
 
 guardar_gastos_en_json(gastos, 'gastos.json')  # Llama a la función para guardar los gastos en un archivo JSON
-    
+
+def leer_gastos_desde_json(nombre_archivo):
+    """
+    Lee la lista de gastos desde un archivo JSON.
+
+    Args:
+        nombre_archivo (str): Nombre del archivo JSON desde donde se leerán los gastos.
+
+    Returns:
+        list: Lista de gastos leída desde el archivo JSON.
+    """
+    try:
+        with open(nombre_archivo, 'r') as archivo:
+            gastos = json.load(archivo)
+            return gastos
+    except FileNotFoundError:
+        print(f"No se encontró el archivo: {nombre_archivo}")
+        return []
+
+print (leer_gastos_desde_json('gastos.json'))  # Llama a la función para leer los gastos desde un archivo JSON
