@@ -33,7 +33,7 @@ def registrar_gasto(gastos, categoria, monto):
     
     
 
-'''(registrar_gasto(gastos, "Alimentos", 50.75))
+(registrar_gasto(gastos, "Alimentos", 50.75))
 (registrar_gasto(gastos, "Transporte", 20.00))
 (registrar_gasto(gastos, "Entretenimiento", 15.50))
 (registrar_gasto(gastos, "Salud", 30.25))
@@ -42,7 +42,7 @@ registrar_gasto(gastos, "Hogar", 150.00)
 (registrar_gasto(gastos, "Educación", 100.00))
 (registrar_gasto(gastos, "Ropa", 75.00))
 (registrar_gasto(gastos, "Viajes", 200.00))
-(registrar_gasto(gastos, "Hogar", 60.00))'''
+(registrar_gasto(gastos, "Hogar", 60.00))
 
 
 #print(gastos)  # Muestra la lista completa de gastos registrados
@@ -225,7 +225,7 @@ def guardar_gastos_en_json(gastos, nombre_archivo):
         None
     """
     with open(nombre_archivo, 'w') as archivo:
-        json.dump(gastos, archivo, indent=4)
+        json.dump(gastos, archivo, indent=4) # json. dump es una función que se utiliza para convertir un objeto python a uno JSON y escribirlo en un archivo.json. en este caso funciona con 3 parametros: 1) gastos: es la lista de gastos que se desea guardar en el archivo JSON. 2) archivo: es el objeto de archivo abierto en modo escritura ('w') donde se escribirá el contenido JSON. 3) indent=4: es un parámetro opcional que especifica la cantidad de espacios para la sangría en el archivo JSON resultante, lo que hace que sea más legible para los humanos.
 
     '''dudas: 
     1) que significa indent=4 en json.dump?:
@@ -274,7 +274,7 @@ def leer_gastos_desde_json(nombre_archivo):
     """
     try:
         with open(nombre_archivo, 'r') as archivo:
-            gastos = json.load(archivo)
+            gastos = json.load(archivo)# json.load se encarga de transformar el contenido del archivo JSON en un objeto de Python (en este caso, una lista de diccionarios).
             return gastos
     except FileNotFoundError:
         print(f"No se encontró el archivo: {nombre_archivo}")
@@ -283,5 +283,36 @@ def leer_gastos_desde_json(nombre_archivo):
 print (leer_gastos_desde_json('gastos.json'))  # Llama a la función para leer los gastos desde un archivo JSON
 
 
+
+
+#función para guardar los inputs de los gastos en un archivo JSON
+def guardar_gastos_input_en_json(nombre_archivo):
+    """
+    Guarda los gastos ingresados por el usuario en un archivo JSON.
+
+    Args:
+        nombre_archivo (str): Nombre del archivo JSON donde se guardarán los gastos.
+
+    Returns:
+        None
+    """
+    gastos_input = []
+    while True:
+        categoria = input("Ingrese la categoría del gasto (o 'salir' para terminar): ")
+        if categoria.lower() == 'salir':
+            break
+        monto = float(input("Ingrese el monto del gasto: "))
+        gasto = {
+            'categoria': categoria,
+            'monto': monto
+        }
+        gastos_input.append(gasto)
+
+    with open(nombre_archivo, 'w') as archivo:
+        json.dump(gastos_input, archivo, indent=4)
+
+guardar_gastos_input_en_json('gastos_input.json')  # Llama a la función para guardar los gastos ingresados por el usuario en un archivo JSONs
+
+leer_gastos_desde_json('gastos_input.json')  # Llama a la función para leer los gastos desde un archivo JSON
 
 
