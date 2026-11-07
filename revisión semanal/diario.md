@@ -39,7 +39,7 @@ Semana 3
 
 miercoles 10:19 pm- 11:00 pm
 jueves 5:13 pm - 5:50 pm
-sabado 5:15 pm -
+sabado 5:15 pm - 6:13 pm
 
 
   Glosario:
