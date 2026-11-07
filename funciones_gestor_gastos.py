@@ -297,7 +297,7 @@ def guardar_gastos_input_en_json(nombre_archivo):
         None
     """
     gastos_input = []
-    while True:
+    while True: #por que se utiliza un bucle while True: para permitir al usuario ingresar múltiples gastos hasta que decida salir. El bucle continuará solicitando la categoría y el monto del gasto hasta que el usuario ingrese 'salir' como categoría, momento en el cual se romperá el bucle con break.
         categoria = input("Ingrese la categoría del gasto (o 'salir' para terminar): ")
         if categoria.lower() == 'salir':
             break
@@ -308,8 +308,12 @@ def guardar_gastos_input_en_json(nombre_archivo):
         }
         gastos_input.append(gasto)
 
+
+
     with open(nombre_archivo, 'w') as archivo:
         json.dump(gastos_input, archivo, indent=4)
+
+        #dudas: 1) porque cada vez que se ejecuta la función guardar_gastos_input_en_json, se sobrescribe el archivo JSON existente con los nuevos gastos ingresados por el usuario. Esto significa que los gastos anteriores se perderán y solo se guardarán los gastos ingresados en la última ejecución de la función. Si deseas mantener un historial de todos los gastos ingresados, tendrías que leer primero el archivo JSON existente, agregar los nuevos gastos a la lista y luego guardar la lista completa nuevamente en el archivo JSON.
 
 guardar_gastos_input_en_json('gastos_input.json')  # Llama a la función para guardar los gastos ingresados por el usuario en un archivo JSONs
 
