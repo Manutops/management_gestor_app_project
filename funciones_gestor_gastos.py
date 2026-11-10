@@ -286,9 +286,10 @@ print (leer_gastos_desde_json('gastos.json'))  # Llama a la función para leer l
 
 
 #función para guardar los inputs de los gastos en un archivo JSON
-def guardar_gastos_input_en_json(nombre_archivo):
+def guardar_gastos_input_en_json_existente(nombre_archivo):
+
     """
-    Guarda los gastos ingresados por el usuario en un archivo JSON.
+    Guarda los gastos ingresados por el usuario en un archivo JSON existente.
 
     Args:
         nombre_archivo (str): Nombre del archivo JSON donde se guardarán los gastos.
@@ -296,27 +297,33 @@ def guardar_gastos_input_en_json(nombre_archivo):
     Returns:
         None
     """
-    gastos_input = []
-    while True: #por que se utiliza un bucle while True: para permitir al usuario ingresar múltiples gastos hasta que decida salir. El bucle continuará solicitando la categoría y el monto del gasto hasta que el usuario ingrese 'salir' como categoría, momento en el cual se romperá el bucle con break.
-        categoria = input("Ingrese la categoría del gasto (o 'salir' para terminar): ")
-        if categoria.lower() == 'salir':
-            break
-        monto = float(input("Ingrese el monto del gasto: "))
-        gasto = {
-            'categoria': categoria,
-            'monto': monto
-        }
-        gastos_input.append(gasto)
+    while True:
+        registro_gasto_input = input("¿Deseas registrar un nuevo gasto? (s/n): ").lower().strip()
+        if registro_gasto_input == 'n':
+            print("No se registró ningún gasto.")
+            break  # Sale del bucle while si el usuario no desea registrar más gastos
+
+        try:
+            with open(nombre_archivo, 'r') as archivo:
+                gastos_existentes = json.load(archivo)
+        except FileNotFoundError:
+            gastos_existentes = []
 
 
+        if registro_gasto_input == 's':
+            categoria = input("Ingrese la categoría del gasto: ")
+            monto = float(input("Ingrese el monto del gasto: "))
+            registrar_gasto(gastos_existentes, categoria, monto)
+            print(f"Gasto registrado: {categoria} - ${monto: .2f}")
 
-    with open(nombre_archivo, 'w') as archivo:
-        json.dump(gastos_input, archivo, indent=4)
+            with open(nombre_archivo, 'w') as archivo:
+                json.dump(gastos_existentes, archivo, indent=4)
+                print(f"Gastos guardados en {nombre_archivo}")
+        else:
+            print("No se registró ningún gasto.")
 
-        #dudas: 1) porque cada vez que se ejecuta la función guardar_gastos_input_en_json, se sobrescribe el archivo JSON existente con los nuevos gastos ingresados por el usuario. Esto significa que los gastos anteriores se perderán y solo se guardarán los gastos ingresados en la última ejecución de la función. Si deseas mantener un historial de todos los gastos ingresados, tendrías que leer primero el archivo JSON existente, agregar los nuevos gastos a la lista y luego guardar la lista completa nuevamente en el archivo JSON.
 
-guardar_gastos_input_en_json('gastos_input.json')  # Llama a la función para guardar los gastos ingresados por el usuario en un archivo JSONs
-
-leer_gastos_desde_json('gastos_input.json')  # Llama a la función para leer los gastos desde un archivo JSON
+guardar_gastos_input_en_json_existente('gastos_input.json')  # Llama a la función para guardar los gastos ingresados por el usuario en un archivo JSON existente
+   
 
 

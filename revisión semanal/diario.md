@@ -37,9 +37,28 @@ Ajuste: Próxima semana toco (1) "Leer y guardar JSON": guardar y cargar los gas
 
 Semana 3
 
-miercoles 10:19 pm- 11:00 pm
-jueves 5:13 pm - 5:50 pm
-sabado 5:15 pm - 6:13 pm
+
+
+1. horas:  hice un total de 2, 25 horas,poniendo el contador actualizado al 8/11/26 a 8,07/100 
+
+2. entregable: 
++ el miercoles entregué el commit de la función de guardar una lista en formato json con la función json.dump() 
++ el jueves hice los commits de anotar cosas en el diccionario y la función de leer un json en python (el proceso inverso basicamente a la anterior función)
++ el sabado hice la explicación en voz alta de todas las funciones que cree linea por linea y agregué al commit todas las sintaxis nueva que aprendí.
+
+3. bloqueo: esta semana no hubo bloqueos en particular, por eso quisa la jornada fue mas corta  de lo que previsto cada día. Sin embargo cuestioné la manera en la que los archivos Json se reescriben una y otra vez cada que el programa arranca de nuevo, lo que provoca que realmente sea inviable trabajar la aplicación desde el terminal de manera viable de momento.
+
+
+4. Ajuste: Próxima semana toco (1) "Dividir código en módulos": separar gastos.py y almacenamiento.py
+   y arreglar la carga del JSON al arrancar, y (2) "SQLite: crear 3 tablas": gastos, categorias y metodos_pago,
+   con CREATE TABLE e INSERT a mano. Si me sobra tiempo, un mini reto sin IA. Mantengo commits y glosario.
+
+
+semana 4
+
+martes inicio 11:18 AM -11:36 AM
+ 
+ 
 
 
   Glosario:
