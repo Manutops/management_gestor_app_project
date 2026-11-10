@@ -56,7 +56,7 @@ Semana 3
 
 semana 4
 
-martes inicio 11:18 AM -11:36 AM
+martes inicio (11:18 AM -11:36 AM)(12:45pm - 1:00 PM)
  
  
 
