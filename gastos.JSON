@@ -38,5 +38,21 @@
     {
         "categoria": "Hogar",
         "monto": 60.0
+    },
+    {
+        "categoria": "belleza",
+        "monto": 160.0
+    },
+    {
+        "categoria": "vivienda",
+        "monto": 600.0
+    },
+    {
+        "categoria": "ocio",
+        "monto": 16.0
+    },
+    {
+        "categoria": "salud",
+        "monto": 160.0
     }
 ]

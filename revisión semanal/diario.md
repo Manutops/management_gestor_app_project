@@ -57,8 +57,16 @@ Semana 3
 semana 4
 
 martes inicio (11:18 AM -11:36 AM)(12:45pm - 1:00 PM)
+miercoles (4:40 PM - )
  
  
+
+
+
+
+
+
+
 
 
   Glosario:
@@ -79,6 +87,30 @@ if a==no:
   break)
 
 - break: clausula para terminar un bucle while.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 - claúsula: son una especie de terminos que se le colocan a una instrucción para darle mayor grado de "condición" a esta misma, permitiendo que se comporte de una manera diferente a la original. EJemplo: (SELECT * FROM clientes WHERE edad > 18) la clausula es el "where edad>18" en python puede ser : "except" "case"
 
