@@ -50,14 +50,15 @@ Semana 3
 
 
 4. Ajuste: Próxima semana toco (1) "Dividir código en módulos": separar gastos.py y almacenamiento.py
-   y arreglar la carga del JSON al arrancar, y (2) "SQLite: crear 3 tablas": gastos, categorias y metodos_pago,
+   y arreglar la carga del JSON al arrancar, y (2) ": crear 3 tablas": gastos, categorias y metodos_pago,
    con CREATE TABLE e INSERT a mano. Si me sobra tiempo, un mini reto sin IA. Mantengo commits y glosario.
 
 
 semana 4
 
 martes inicio (11:18 AM -11:36 AM)(12:45pm - 1:00 PM)
-miercoles (4:40 PM - )
+miercoles (4:40 PM -5:20 PM )
+jueves(8:35 PM - )
  
  
 
@@ -87,6 +88,17 @@ if a==no:
   break)
 
 - break: clausula para terminar un bucle while.
+
+- sqlite3 nombre_de_tu_base_de_datos.db : es para crear o llamar una base de datos relacional
+
+- create table nombre_tabla : para crear la BD, se usa un lenaguaje sql de toda la vida directamente desde la terminal.
+
+- .table : es para ver las tablas creadas
+
+- .schema nombre_tabla : es para ver el esquema de la tabla 
+
+- .exit : para salir de sqlite3 
+
 
 
 
