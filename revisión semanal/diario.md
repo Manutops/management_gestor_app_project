@@ -56,17 +56,30 @@ Semana 3
 
 semana 4
 
-martes inicio (11:18 AM -11:36 AM)(12:45pm - 1:00 PM)
-miercoles (4:40 PM -5:20 PM )
-jueves(8:35 PM - )
- 
- 
+
+1. horas:  hice un total de 1,8 horas,poniendo el contador actualizado al 15/11/26 a 9.87/100 
+
+2. entregable:
++ el martes  arreglé el codigo de las funciones para que funcionaran en el json de manera coherente con commit que lo respalda.
++ el miercoles separé el codigo en modulos y cree el modulo funciones y el modulo funciones json. con commits que respaldan el trabajo
++ el jueves cree las tablas solicitadas en sqlite3 directamente desde la terminal sin embargo no hice ningun registro en las tablas. 
+
+3. bloqueo: esta semana me puse a pensar que para que la modulación tenga sentido debo crear funciones que operen directamente con los archivos json y en esas funciones llamamos a las funciones que creamos en un principio. Por otro lado las tablas sqlite3 tengo la duda de como se trabaja el tema de la cardinalidad en sqlite3 y es algo vital para asignar claves foraneas y normalizar la base de datos
 
 
 
+4. Ajuste: Próxima semana toco (1) "15 consultas SELECT/JOIN": insertar registros y hacer 5 consultas
+   (SELECT, WHERE, ORDER BY, SUM con GROUP BY, un JOIN) y (2) "Debugger: 5 breakpoints" sobre el gestor
+   de gastos modularizado. Fijo 3 días y hora de inicio (ej. martes, jueves y sábado a las 20:00).
+   Meta de horas revisada: 70-75. Activar PRAGMA foreign_keys = ON al abrir la base de datos.
 
 
+semana 5: (9:58 PM- 10:45 PM)
 
+dudas: 
+
+- sqlite3 funciona en cualquier computadora desde la terminal? 
+- que pasa si abro la terminal de un directorio desde una computadora que usa ese directorio de modo compartido? ejemplo: computadora a comparte archivos a computadora b por wifi y computadora b abre powershell del directorio de computadora a.
 
 
 

@@ -103,5 +103,7 @@ def calcular_gastos_totales(nombre_archivo):
         print(f"El archivo {nombre_archivo} no contiene datos válidos.")
         None
 
+#duda: ¿como funciona la clausula json.jsondecodeerror?La cláusula `json.JSONDecodeError` se utiliza para manejar excepciones que ocurren cuando se intenta decodificar un archivo JSON que no contiene datos válidos. Por ejemplo, si el archivo JSON está vacío, tiene una sintaxis incorrecta o contiene datos que no se pueden interpretar como JSON
+
 
 calcular_gastos_totales("gastos.json")
