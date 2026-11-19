@@ -112,6 +112,11 @@ if a==no:
 
 - .exit : para salir de sqlite3 
 
+- .headers on: para poner mejor el visual de la powershell
+
+- .mode table: para mostrar mejor la tabla en el powershell
+
+- select * from name_table : la clasica funcion para mostrar una tabla
 
 
 
