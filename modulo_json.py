@@ -101,9 +101,13 @@ def calcular_gastos_totales(nombre_archivo):
         print(f"No se encontró el archivo {nombre_archivo}.")
     except json.JSONDecodeError:
         print(f"El archivo {nombre_archivo} no contiene datos válidos.")
-        None
+        return None
 
 #duda: ¿como funciona la clausula json.jsondecodeerror?La cláusula `json.JSONDecodeError` se utiliza para manejar excepciones que ocurren cuando se intenta decodificar un archivo JSON que no contiene datos válidos. Por ejemplo, si el archivo JSON está vacío, tiene una sintaxis incorrecta o contiene datos que no se pueden interpretar como JSON
 
 
 calcular_gastos_totales("gastos.json")
+
+
+
+#duda: pq cuando pongo un breakpoint y empiezo a presionar f10 se salta a la siguiente función y no se queda en la misma linea? Esto puede ocurrir debido a cómo el depurador maneja las llamadas a funciones y la ejecución del código. Cuando presionas F10 (Step Over), el depurador ejecuta la línea actual y luego se mueve a la siguiente línea de código, incluso si esa línea está dentro de una función llamada. Si deseas permanecer dentro de la misma función y ver cómo se ejecuta línea por línea, puedes usar F11 (Step Into) para entrar en la función llamada y depurar su contenido.

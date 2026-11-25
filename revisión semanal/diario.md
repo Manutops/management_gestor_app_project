@@ -74,12 +74,37 @@ semana 4
    Meta de horas revisada: 70-75. Activar PRAGMA foreign_keys = ON al abrir la base de datos.
 
 
-semana 5: (9:58 PM- 10:45 PM)
+semana 5: 
+Martes(9:58 PM- 10:45 PM)
+Miercoles(45min)
+Viernes (10:35 AM-10:45 AM )(10:30 PM - 10:50 PM)
+ (2,03 Horas)
+
+1. Horas: hice un total de 2,03 horas, poniendo el contador actualizado al 22/11/26 a 11,9/100 
+2. entregable: 
+  + el martes me puse a trabajar con las BD haciendo inserts con commits en git que lo demuestran.
+  + el miercoles procedí a hacer consultas estrategicas para familiarizarme con sqlite3 y la consultas de datos simples como select and where con commits que lo demuestran.
+  + el viernes seguí con ese proceso de aprendizaje pero me estanque con problemas con los comandos pragma que a pesar de que los escribes mal ellos igual se ejecutan.(el viernes no hubo commits)
+3. bloqueos: mas que bloqueos tuve fue un proceso crudo de fricción usando la consola powershell usando sqlite3 el cual es interesante de explorar  y aprender. Lo unico que no me gustó no hacer esta semana por falta de tiempo fue hacer los 5 breakpoints, que honestamente no se ni como abordar. 
+4. Ajuste: Próxima semana toco (1) "Debugger: 5 breakpoints" en el gestor de gastos, con 2 sesiones,
+   siguiendo el recorrido de main.py, añadir_gasto, guardar y cargar, y (2) "15 consultas SELECT/JOIN"
+   con 1 sesión: SUM con GROUP BY, un JOIN y la prueba de clave foránea inexistente. Verifico cada PRAGMA
+   con PRAGMA foreign_keys; Meta de horas revisada: 60. Mantengo martes, miércoles y viernes.
+
+
+Martes 24 (1h con 18 min )
+
+
 
 dudas: 
 
-- sqlite3 funciona en cualquier computadora desde la terminal? 
-- que pasa si abro la terminal de un directorio desde una computadora que usa ese directorio de modo compartido? ejemplo: computadora a comparte archivos a computadora b por wifi y computadora b abre powershell del directorio de computadora a.
+- sqlite3 funciona en cualquier computadora desde la terminal? : la respuesta es si, siempre y cuando este instalado.
+- que pasa si abro la terminal de un directorio desde una computadora que usa ese directorio de modo compartido? ejemplo: computadora a comparte archivos a computadora b por wifi y computadora b abre powershell del directorio de computadora a: lo que pasa es que si puedes operar , de echo estas escribiendo esto desde la compu B
+
+- que son las variables locales y globales cuando uno make a run and debug?: 
+- como funciona f10 cuando aparece un breakpoint ?
+
+
 
 
 
