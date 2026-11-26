@@ -93,6 +93,8 @@ Viernes (10:35 AM-10:45 AM )(10:30 PM - 10:50 PM)
 
 
 Martes 24 (1h con 18 min )
+Miercoles 25 (9:25 pm- 10:08)
+
 
 
 
@@ -101,8 +103,8 @@ dudas:
 - sqlite3 funciona en cualquier computadora desde la terminal? : la respuesta es si, siempre y cuando este instalado.
 - que pasa si abro la terminal de un directorio desde una computadora que usa ese directorio de modo compartido? ejemplo: computadora a comparte archivos a computadora b por wifi y computadora b abre powershell del directorio de computadora a: lo que pasa es que si puedes operar , de echo estas escribiendo esto desde la compu B
 
-- que son las variables locales y globales cuando uno make a run and debug?: 
-- como funciona f10 cuando aparece un breakpoint ?
+- que son las variables locales y globales cuando uno make a run and debug?: las locales son las que se ejecutan en el mismo codigo de las funciones o bucles y se borran apenas termina esa instrucción(por ejemplo lo que está dentro de un bucle if o un bucle for ). Las globales son las variables que se ejecutan justo al iniciar un programa y se pueden leer en cualquier momento de ejecución (por ejemplo cuando dices import tal librería)
+- como funciona f10 cuando aparece un breakpoint ? lo que hace el f10 es revisar solo la función que está en el breakpoint, las demas ni las nota. 
 
 
 

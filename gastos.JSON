@@ -54,5 +54,13 @@
     {
         "categoria": "nataci\u00f3n",
         "monto": 78.0
+    },
+    {
+        "categoria": "bienestar",
+        "monto": 63.0
+    },
+    {
+        "categoria": "crecimiento personal",
+        "monto": 126.0
     }
 ]
