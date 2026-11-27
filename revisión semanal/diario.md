@@ -94,6 +94,8 @@ Viernes (10:35 AM-10:45 AM )(10:30 PM - 10:50 PM)
 
 Martes 24 (1h con 18 min )
 Miercoles 25 (9:25 pm- 10:08)
+jueves 26 (10:30 pm - 10:48 pm)
+
 
 
 
