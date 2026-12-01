@@ -91,6 +91,9 @@ Viernes (10:35 AM-10:45 AM )(10:30 PM - 10:50 PM)
    con 1 sesión: SUM con GROUP BY, un JOIN y la prueba de clave foránea inexistente. Verifico cada PRAGMA
    con PRAGMA foreign_keys; Meta de horas revisada: 60. Mantengo martes, miércoles y viernes.
 
+
+
+semana 6
 1. horas hice un total de 3,32 horas para un marcador de actualizado de 15,22h /100h
 2. entregable: se completaron todas las tareas y se hizo commits correspondientes. se puso los 5 breakpoints y se hizo la consulta select join pero con ayuda de la IA
 3. bloqueos: me bloqueé en el apartado del join, si entiendo la función de esas consultas pero no comprendo bien como es la sintaxis para hacer esas consultas de manera oportuna.
