@@ -91,10 +91,11 @@ Viernes (10:35 AM-10:45 AM )(10:30 PM - 10:50 PM)
    con 1 sesión: SUM con GROUP BY, un JOIN y la prueba de clave foránea inexistente. Verifico cada PRAGMA
    con PRAGMA foreign_keys; Meta de horas revisada: 60. Mantengo martes, miércoles y viernes.
 
+1. horas hice un total de 3,32 horas para un marcador de actualizado de 15,22h /100h
+2. entregable: se completaron todas las tareas y se hizo commits correspondientes. se puso los 5 breakpoints y se hizo la consulta select join pero con ayuda de la IA
+3. bloqueos: me bloqueé en el apartado del join, si entiendo la función de esas consultas pero no comprendo bien como es la sintaxis para hacer esas consultas de manera oportuna.
+4. para esta semana quisiera profundizar con github y sql otra vez.
 
-Martes 24 (1h con 18 min )
-Miercoles 25 (9:25 pm- 10:08)
-jueves 26 (10:30 pm - 10:48 pm)
 
 
 
@@ -146,6 +147,12 @@ if a==no:
 - .mode table: para mostrar mejor la tabla en el powershell
 
 - select * from name_table : la clasica funcion para mostrar una tabla
+
+- select * from name_table WHERE _condicion_ 
+
+_condicion_: like, in, =, >,<, 
+
+- inner join: sirve para mostrar con eficacia y legibilidad la tabla sin requerir saber leer los id y las claves foraneas
 
 
 
