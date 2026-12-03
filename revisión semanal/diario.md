@@ -97,7 +97,11 @@ semana 6
 1. horas hice un total de 3,32 horas para un marcador de actualizado de 15,22h /100h
 2. entregable: se completaron todas las tareas y se hizo commits correspondientes. se puso los 5 breakpoints y se hizo la consulta select join pero con ayuda de la IA
 3. bloqueos: me bloqueé en el apartado del join, si entiendo la función de esas consultas pero no comprendo bien como es la sintaxis para hacer esas consultas de manera oportuna.
-4. para esta semana quisiera profundizar con github y sql otra vez.
+4. Ajuste: Próxima semana toco (1) "Rama por funcionalidad" y "Pull Request propio": rama
+   feature/filtrar-categoria, PR en GitHub, revisión de mis propios cambios y merge a main,
+   y (2) "15 consultas SELECT/JOIN": escribir de memoria JOIN, JOIN con SUM/GROUP BY y doble JOIN,
+   más 2 consultas propias (WHERE y ORDER BY con LIMIT). Meta de horas revisada: 65.
+   Mantengo martes, miércoles y viernes.
 
 
 

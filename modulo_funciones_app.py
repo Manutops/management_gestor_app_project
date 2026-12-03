@@ -152,12 +152,13 @@ def eliminar_gasto_por_monto_y_categoria(monto, categoria):
 
 
 
-def filtrar_gastos_por_categoria(categoria):
+def filtrar_gastos_por_categoria(categoria, gastos):
     """
     Filtra los gastos registrados por categoría.
 
     Args:
         categoria (str): Categoría por la cual filtrar los gastos.
+        gastos (list): Lista de gastos registrados.
 
     Returns:
         list: Lista de gastos filtrados por categoría.

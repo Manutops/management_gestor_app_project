@@ -1,3 +1,5 @@
+from ast import mod
+
 import modulo_funciones_app
 import json
 #función para guardar los inputs de los gastos en un archivo JSON
@@ -108,6 +110,33 @@ def calcular_gastos_totales(nombre_archivo):
 
 calcular_gastos_totales("gastos.json")
 
-
-
 #duda: pq cuando pongo un breakpoint y empiezo a presionar f10 se salta a la siguiente función y no se queda en la misma linea? Esto puede ocurrir debido a cómo el depurador maneja las llamadas a funciones y la ejecución del código. Cuando presionas F10 (Step Over), el depurador ejecuta la línea actual y luego se mueve a la siguiente línea de código, incluso si esa línea está dentro de una función llamada. Si deseas permanecer dentro de la misma función y ver cómo se ejecuta línea por línea, puedes usar F11 (Step Into) para entrar en la función llamada y depurar su contenido.
+
+
+def filtrar_Categorias(nombre_archivo, categoria):
+    """
+    Filtra los gastos por categoría desde un archivo JSON.
+
+    Args:
+        nombre_archivo (str): Nombre del archivo JSON donde se encuentran los gastos.
+        categoria (str): Categoría por la cual se filtrarán los gastos.
+
+    Returns:
+        None
+    """
+    try:
+        with open(nombre_archivo, 'r') as archivo:
+            gastos = json.load(archivo)
+            gastos_filtrados = modulo_funciones_app.filtrar_gastos_por_categoria(categoria, gastos)
+            if gastos_filtrados:
+                
+                modulo_funciones_app.listar_gastos(gastos_filtrados)
+            else:
+                print(f"No se encontraron gastos con la categoría '{categoria}'.")
+    except FileNotFoundError:
+        print(f"No se encontró el archivo {nombre_archivo}.")
+    except json.JSONDecodeError:
+        print(f"El archivo {nombre_archivo} no contiene datos válidos.")
+
+
+filtrar_Categorias("gastos.json", "Hogar")
