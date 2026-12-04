@@ -1,25 +1,28 @@
 
 
-gastos = []  # Lista para almacenar los gastos registrados
+  # Lista para almacenar los gastos registrados
 
 # funcion para registrar un gasto
-def registrar_gasto(gastos, categoria, monto):
+def registrar_gasto( categoria, monto):
     """
     Registra un gasto en la lista de gastos.
 
     Args:
-        gastos (list): Lista de gastos existentes.
+       
         categoria (str): Categoría del gasto.
         monto (float): Monto del gasto.
 
     Returns:
         el print de Gastos
     """
+
+    gastos = []
     gasto = {
         'categoria': categoria,
         'monto': monto
     }
     gastos.append(gasto)
+    return gastos 
 
     
 
@@ -53,13 +56,14 @@ def listar_gastos(gastos):
         print("No hay gastos registrados.")
         return
 
-    print("Gastos registrados:")
+
+    
     for gasto in gastos:
         '''Imprime la información de cada gasto 
         en un formato legible. Cuando uno trabaja con diccionarios dentro de listas,
           se puede acceder a los valores de las claves utilizando 
           la sintaxis gasto['clave'].'''
-        print(f"Categoría: {gasto['categoria']}, Monto: ${gasto['monto']: .2f}")
+        return f"Categoría: {gasto['categoria']}, Monto: ${gasto['monto']: .2f}"
 
 
 
@@ -77,7 +81,7 @@ def calcular_total_gastos(gastos):
         float: Total de los gastos.
     """
     total = sum(gasto['monto'] for gasto in gastos)
-    return total
+    return  f"Total de gastos: ${total: .2f}"
 
 
 

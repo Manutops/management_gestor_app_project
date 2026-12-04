@@ -103,6 +103,8 @@ semana 6
    más 2 consultas propias (WHERE y ORDER BY con LIMIT). Meta de horas revisada: 65.
    Mantengo martes, miércoles y viernes.
 
+miercoles(8:00 PM -10:116 PM)
+
 
 
 

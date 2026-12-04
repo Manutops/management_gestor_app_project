@@ -1,66 +1,26 @@
 [
     {
-        "categoria": "Alimentos",
-        "monto": 50.75
-    },
-    {
-        "categoria": "Transporte",
-        "monto": 20.0
-    },
-    {
-        "categoria": "Entretenimiento",
-        "monto": 15.5
-    },
-    {
-        "categoria": "Salud",
-        "monto": 30.25
-    },
-    {
-        "categoria": "Servicios",
-        "monto": 45.0
+        "categoria": "licencias",
+        "monto": 468.0
     },
     {
         "categoria": "Hogar",
-        "monto": 150.0
+        "monto": 56.0
     },
     {
-        "categoria": "Educaci\u00f3n",
-        "monto": 100.0
+        "categoria": "carro",
+        "monto": 23.0
     },
     {
-        "categoria": "Ropa",
-        "monto": 75.0
+        "categoria": "cine",
+        "monto": 99.0
     },
     {
-        "categoria": "Viajes",
-        "monto": 200.0
+        "categoria": "hogar",
+        "monto": 55.0
     },
     {
-        "categoria": "Hogar",
-        "monto": 60.0
-    },
-    {
-        "categoria": "lavander\u00eda",
+        "categoria": "natacion",
         "monto": 45.0
-    },
-    {
-        "categoria": "entretenimiento",
-        "monto": 78.0
-    },
-    {
-        "categoria": "membresias",
-        "monto": 66.0
-    },
-    {
-        "categoria": "nataci\u00f3n",
-        "monto": 78.0
-    },
-    {
-        "categoria": "bienestar",
-        "monto": 63.0
-    },
-    {
-        "categoria": "crecimiento personal",
-        "monto": 126.0
     }
 ]
