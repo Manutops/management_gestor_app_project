@@ -103,7 +103,22 @@ semana 6
    más 2 consultas propias (WHERE y ORDER BY con LIMIT). Meta de horas revisada: 65.
    Mantengo martes, miércoles y viernes.
 
-miercoles(8:00 PM -10:116 PM)
+semana 7
+miercoles(8:00 PM -10:16 PM)
+jueves (36 min)
+
+1. horas: hice un total de 2,86 h para un marcador actualizado de 18,09/100h
+2. entregable: 
+  + miercoles: hice un intensivo de como realizar el main y conectarlo todo con las funciones, fue un proceso de remodificar funciones pero se logró con exito. Cabe resaltar que hice toda esta modificación en una rama de git llamada rama1, es decir, el master no tiene el modulo main.
+
+  + jueves: nos pusimos a aprender el concepto fundamental de join en bases de datos sql y entendí la logica detras del join. Ahora se que el join es una consulta basica si queremos armar una tabla legible en un programa.
+
+3. bloqueos: estuve mucho tiempo trabado buscando que las funciones  json y del programa funcionaran correctamente. ya que estaban adecuadas para funcionar con valores del mismo repositorio. Sim embargo, tuve que recurrir a los breakpoints para hayar donde estaba fallando el programa y donde la logica se rompia. No hice nada de los Pull request pq no tenia la menor idea y cuando iba a afrontarlo ya estaba muy agotado mentalmente. 
+
+4. Ajuste: Próxima semana (carga baja, menos de 3 h) toco solo "Pull Request propio", en 3 sesiones:
+   (1) crear repo vacío en GitHub, conectar con git remote add origin y subir master y rama1;
+   (2) crear el PR de rama1 a master y revisar Files changed; (3) merge y limpieza.
+   Sin SQL nuevo. Commit pendiente de consultas.sql. Meta de horas: 65.S
 
 
 
