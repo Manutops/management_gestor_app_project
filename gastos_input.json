@@ -1,5 +1,9 @@
 [
     {
+        "categoria": "hogar",
+        "monto": 34.0
+    },
+    {
         "categoria": "transporte",
         "monto": 5000.0
     },
